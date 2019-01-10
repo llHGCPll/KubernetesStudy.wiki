@@ -57,26 +57,26 @@
 <p>&nbsp;</p>
 <h3>사용한 명령어들</h3>
 <hr />
-<blockquote><p><code>gcloud auth list</code> / gcloud에서 active된 account 리스트 보기
-<code>gcloud config list project</code> / project ID 리스트를 확인하기
-<code>gcloud docker -- push gcr.io/[project-id]/REPOSITORY:tag</code>
-<code>gcloud docker -- pull gcr.io/[project-id]/REPOSITORY:tag</code>
-<code>dockeer run -p local port/container port -d gcr.io/[project-id]/REPOSITORY:tag</code>
-<code>docker run *****</code> /  만약 local에 <strong>*</strong>에 해당하는 image가 없다면 docker hub라고 불리는 public registry에서 pull해온다.
-<code>docker images</code> / 이미지를 확인할 수 있다.
-<code>docker ps / running container</code> 리스트를 확인
-<code>docker ps -a / finished container</code> 까지 볼 수 있다. Container ID 등 metadata를 알아낼 수 있다. 
-<code>doker run --name [container-name][IMAGE]</code>/ container name을 직접 정의하면서 이미지를 실행하기
-<code>docker run -p</code> / running container에서 port publish하기
-<code>docker build -t image-name:tag</code> / -t는 name:tag 문법으로 name과 tag를 정해준다.
-<code>curl [URL]</code> / URl에 해당하는 페이지를 연다
-<code>docker exec -it [container_id] bash</code> 대화형 bash 세션을 컨테이너 안에서 실행한다. / -it은 컨테이너와 소통할 수 있게 한다.
-<code>docker inspect [container_id] --format</code> / Docker의 metadata를 조사할 수 있다.
-<code>docker stop $(docker ps -q)</code>
-<code>docker rm $(docker ps -aq)</code>
-<code>docker rmi [REPOSITOY] gcr.io/[project-id]/]REPOSITORY]:[tag]</code> / 이미지를 삭제한다.
-<code>docker rmi node:6</code> / node:6의 자식 이미지들을 삭제한다.
-<code>docker rmi $(docker images -aq)</code> / 남은 이미지들을 삭제한다.</p>
+<blockquote><p><code>gcloud auth list</code> / gcloud에서 active된 account 리스트 보기 <br>
+<code>gcloud config list project</code> / project ID 리스트를 확인하기<br>
+<code>gcloud docker -- push gcr.io/[project-id]/REPOSITORY:tag</code><br>
+<code>gcloud docker -- pull gcr.io/[project-id]/REPOSITORY:tag</code><br>
+<code>dockeer run -p local port/container port -d gcr.io/[project-id]/REPOSITORY:tag</code><br>
+<code>docker run *****</code> /  만약 local에 <strong>*</strong>에 해당하는 image가 없다면 docker hub라고 불리는 public registry에서 pull해온다.<br>
+<code>docker images</code> / 이미지를 확인할 수 있다.<br>
+<code>docker ps / running container</code> 리스트를 확인<br>
+<code>docker ps -a / finished container</code> 까지 볼 수 있다. Container ID 등 metadata를 알아낼 수 있다. <br>
+<code>doker run --name [container-name][IMAGE]</code>/ container name을 직접 정의하면서 이미지를 실행하기<br>
+<code>docker run -p</code> / running container에서 port publish하기<br>
+<code>docker build -t image-name:tag</code> / -t는 name:tag 문법으로 name과 tag를 정해준다.<br>
+<code>curl [URL]</code> / URl에 해당하는 페이지를 연다.<br>
+<code>docker exec -it [container_id] bash</code> 대화형 bash 세션을 컨테이너 안에서 실행한다. / -it은 컨테이너와 소통할 수 있게 한다.<br>
+<code>docker inspect [container_id] --format</code> / Docker의 metadata를 조사할 수 있다.<br>
+<code>docker stop $(docker ps -q)</code><br>
+<code>docker rm $(docker ps -aq)</code><br>
+<code>docker rmi [REPOSITOY] gcr.io/[project-id]/]REPOSITORY]:[tag]</code> / 이미지를 삭제한다.<br>
+<code>docker rmi node:6</code> / node:6의 자식 이미지들을 삭제한다.<br>
+<code>docker rmi $(docker images -aq)</code> / 남은 이미지들을 삭제한다.</p><br>
 </blockquote>
 <h3>결론</h3>
 <hr />
