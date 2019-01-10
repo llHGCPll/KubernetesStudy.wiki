@@ -71,6 +71,7 @@
 <code>docker build -t image-name:tag</code> / -t는 name:tag 문법으로 name과 tag를 정해준다.<br>
 <code>curl [URL]</code> / URl에 해당하는 페이지를 연다.<br>
 <code>docker exec -it [container_id] bash</code> 대화형 bash 세션을 컨테이너 안에서 실행한다. / -it은 컨테이너와 소통할 수 있게 한다.<br>
+<code>docker run -i -t </code> /-i는 interactive의 약자로 사용자가 I/O 을 할 수 있게 만들어준다. -t는 가상 터미널 환경을 에물레이션 해준다.<br>
 <code>docker inspect [container_id] --format</code> / Docker의 metadata를 조사할 수 있다.<br>
 <code>docker stop $(docker ps -q)</code><br>
 <code>docker rm $(docker ps -aq)</code><br>
