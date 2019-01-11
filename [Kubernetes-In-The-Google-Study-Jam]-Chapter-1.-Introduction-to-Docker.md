@@ -43,9 +43,9 @@ cluster는 구글이 호스팅하는 Kubernetes master API server와 woker nodes
 
 pod는 관리와 네트워킹 목적으로 묶인 컨테이너들의 그룹이다. pod는 한 개 혹은 여러개의 컨테이너를 포함할 수 있다. `deployment` object는 pod를 생성하거나 확장할 때 사용하는 것이 권장된다. pod 생성할 떄는 kubectl 명령어를 이용한다.
 
-> pod 생성을 위해 명령어 입력
+>  pod 생성을 위해 명령어 입력
 
-> `kubectl run hello-node \
+>  `kubectl run hello-node \
 >     --image=gcr.io/[PROJECT_ID]/hello-node:v1 \
 >     --port=8080`
 
@@ -65,8 +65,7 @@ Kubernetes master는 load balancer를 생성하고 Google Cloud Platform의 외�
 
 `kubectl get services`
 
-> output
-
+ OUTPUT
 > NAME         CLUSTER-IP     EXTERNAL-IP      PORT(S)    AGE
 > hello-node   10.3.250.149   104.154.90.147   8080/TCP   1m
 > kubernetes   10.3.240.1     <none>           443/TCP    5m
