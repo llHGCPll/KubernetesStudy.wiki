@@ -113,7 +113,7 @@ Kubernetes는 여러분의 replicatioon controller를 자연스럽게 새로운 
 
 ## 결론
 
-> Kubernetes는 cluster를 생성할 수 있는데 cluster는 구글이 호스팅하는 Kubernetes master API server에 존재하고 worker nodes를 세팅한다. woker nodes는 가상 계산 엔진이다.
-> kubernetes는 여러개의 container를 pod로 그룹화 시켜서 관리하고 네트워킹할 수 있다. (kubectl run 명령어를 통해서 deployment object가 생성된다.)
-> Kubernetes를 통해서 docker의 이미지를 우리가 사용하는 인터넷에서 접근할 수 있도록 한다.
-> 이미 구축한 deploy를 쉽게 확장할 수 있다.
+* Kubernetes는 cluster를 생성할 수 있는데 cluster는 구글이 호스팅하는 Kubernetes master API server에 존재하고 worker nodes를 세팅한다. woker nodes는 가상 계산 엔진이다.
+* kubernetes는 여러개의 container를 pod로 그룹화 시켜서 관리하고 네트워킹할 수 있다. (kubectl run 명령어를 통해서 deployment object가 생성된다.)
+* Kubernetes를 통해서 docker의 이미지를 우리가 사용하는 인터넷에서 접근할 수 있도록 한다.
+* 이미 구축한 deploy를 쉽게 확장할 수 있다.
