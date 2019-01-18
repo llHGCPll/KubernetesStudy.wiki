@@ -42,10 +42,10 @@ spec:
       targetPort: 80
 ```
 
-service 생성해야 한다 
-포트 80:80을 연결한다 
-selector에는 app: "auth"이다 
-auth deployment 생성시 yaml에도 같은 내용이다 
+service 생성해야 한다   
+포트 80:80을 연결한다  
+selector에는 app: "auth"이다   
+auth deployment 생성시 yaml에도 같은 내용이다    
 
 ```
 kubectl create secret generic tls-certs --from-file tls/
@@ -88,9 +88,9 @@ spec:
   type: LoadBalancer
 ```
 
-service/frontend.yaml 은 LoadBalancer 서비스를 만든다
-LoadBalancer를 만들면 curl을 통해서 EXTERNAL-IP로 요청을 보낼 수 있게 된다
-포트는 443:443을 사용한다
+service/frontend.yaml 은 LoadBalancer 서비스를 만든다   
+LoadBalancer를 만들면 curl을 통해서 EXTERNAL-IP로 요청을 보낼 수 있게 된다   
+포트는 443:443을 사용한다   
 
 ```
 kubectl get services frontend
